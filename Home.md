@@ -1,1 +1,1 @@
-Welcome to the nevah5 wiki!
+- [Test](https://github.com/Nevah5/nevah5/wiki/test)
